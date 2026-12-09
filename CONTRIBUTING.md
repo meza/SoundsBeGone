@@ -49,6 +49,10 @@ If you are proposing a feature:
 - Keep the scope as narrow as possible, to make it easier to implement.
 - Remember that this is a volunteer-driven project, and that contributions are welcome :)
 
+## How to review code
+
+Start with the [code review guides](docs/reviewing-code/README.md).
+
 ## Ground Rules
 
 ### Do
