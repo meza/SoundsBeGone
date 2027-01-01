@@ -65,6 +65,7 @@ import gg.meza.soundsbegone.client.TranslationReminder;
 
 import gg.meza.soundsbegone.client.neoforge.ConfigScreenFactory;
 import net.minecraft.client.Minecraft;
+import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.ModContainer;
 import net.neoforged.fml.common.EventBusSubscriber;
@@ -80,7 +81,7 @@ import net.neoforged.neoforge.event.entity.player.PlayerEvent;
 
 import java.util.Date;
 
-@Mod(SoundsBeGoneConfig.MOD_ID)
+@Mod(value = SoundsBeGoneConfig.MOD_ID, dist = Dist.CLIENT)
 public class SoundsBeGone {
 
     public SoundsBeGone(ModContainer container) {
@@ -90,9 +91,9 @@ public class SoundsBeGone {
     }
 
     /^? if >= 1.21.6 {^/
-    @EventBusSubscriber(modid = SoundsBeGoneConfig.MOD_ID)
+    @EventBusSubscriber(modid = SoundsBeGoneConfig.MOD_ID, value = Dist.CLIENT)
     /^?} else {^/
-    /^@EventBusSubscriber(bus = EventBusSubscriber.Bus.GAME ,modid = SoundsBeGoneConfig.MOD_ID)
+    /^@EventBusSubscriber(bus = EventBusSubscriber.Bus.GAME, modid = SoundsBeGoneConfig.MOD_ID, value = Dist.CLIENT)
     ^//^?}^/
     public static class GameModEvents {
         static int tickCounter = 0;
@@ -125,9 +126,9 @@ public class SoundsBeGone {
     }
 
     /^? if >= 1.21.6 {^/
-    @EventBusSubscriber(modid = SoundsBeGoneConfig.MOD_ID)
+    @EventBusSubscriber(modid = SoundsBeGoneConfig.MOD_ID, value = Dist.CLIENT)
     /^?} else {^/
-    /^@EventBusSubscriber(bus = EventBusSubscriber.Bus.MOD ,modid = SoundsBeGoneConfig.MOD_ID)
+    /^@EventBusSubscriber(bus = EventBusSubscriber.Bus.MOD, modid = SoundsBeGoneConfig.MOD_ID, value = Dist.CLIENT)
     ^//^?}^/
     public static class ClientModEvents {
 
